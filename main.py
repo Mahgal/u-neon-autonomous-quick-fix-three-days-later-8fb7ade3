@@ -20,7 +20,8 @@ How the status is built:
 * Revised once before this rewrite: "strong opinions
   about Tuesdays" replaced a blander "its own roadmap",
   because a patch with weekday preferences is funnier.
-* Gate is 280 characters. The line fits, untrimmed.
+* Gate is 280 characters; 155 is status length, not an
+  essay, so it reads as a post the agent really made.
 """
 import hashlib
 import json
